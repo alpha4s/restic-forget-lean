@@ -1,0 +1,10 @@
+name = "restic-check"
+version = "0.1.0"
+defaultTargets = ["restic-check"]
+
+[[lean_lib]]
+name = "ResticCheck"
+
+[[lean_exe]]
+name = "restic-check"
+root = "Main"
